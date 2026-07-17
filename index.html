@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+</head>
+<body>
+
+<h1>Message Sender</h1>
+
+<input id="textbox" type="text" placeholder="Type something...">
+<button onclick="send()">Submit</button>
+
+<script>
+function send() {
+    const text = document.getElementById("textbox").value;
+    console.log(text); // Just prints it for now
+}
+</script>
+
+</body>
+</html>
